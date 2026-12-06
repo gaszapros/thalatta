@@ -1,17 +1,33 @@
 @font-face {
-  font-family: "Instrument Sans";
+  font-family: "Newsreader";
   font-style: normal;
-  font-weight: 400;
+  font-weight: 300;
   font-display: swap;
-  src: url("../fonts/instrument-sans/instrument-sans-400.woff2") format("woff2");
+  src: url("../fonts/newsreader/newsreader-300.woff2") format("woff2");
 }
 
 @font-face {
-  font-family: "Instrument Sans";
+  font-family: "Newsreader";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/newsreader/newsreader-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/manrope/manrope-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Manrope";
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("../fonts/instrument-sans/instrument-sans-500.woff2") format("woff2");
+  src: url("../fonts/manrope/manrope-500.woff2") format("woff2");
 }
 
 *,
@@ -43,16 +59,17 @@ img {
 h1,
 h2,
 h3 {
-  line-height: 1.18;
-  font-weight: 500;
-  letter-spacing: -0.025em;
+  font-family: $display;
+  line-height: 1.14;
+  font-weight: 400;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 }
 
 h1 {
   margin: 0 0 1rem;
-  font-size: clamp(2.15rem, 4.4vw, 3.45rem);
-  font-weight: 400;
+  font-size: clamp(2.4rem, 4.6vw, 3.8rem);
+  font-weight: 300;
 }
 
 h2 {
@@ -122,7 +139,7 @@ a:hover {
 }
 
 .section {
-  padding: 5.25rem 0;
+  padding: 6.25rem 0;
   scroll-margin-top: calc(#{$header} + 0.75rem);
   background: $white;
 }
@@ -173,8 +190,9 @@ a:hover {
   font-weight: 500;
   font-size: 0.95rem;
   font-family: inherit;
-  border: 2px solid $blue;
-  border-radius: 2px;
+  border: 1px solid $blue;
+  border-radius: 0;
+  letter-spacing: 0.03em;
   cursor: pointer;
   line-height: 1.2;
 }
@@ -221,15 +239,15 @@ a:hover {
   z-index: 1;
   background: $paper;
   border-bottom: 1px solid $line;
-  box-shadow: 0 12px 28px rgba($sea, 0.05);
-  padding: 3.4rem 0 2.6rem;
+  padding: 5.5rem 0 4.25rem;
 }
 
 main > .page-hero:last-child {
   margin-bottom: 2.75rem;
 }
 
-.page-hero + .section + .section {
+.page-hero + .section + .section,
+.photo-hero + .section + .section {
   background: $paper;
   box-shadow: inset 0 1px 0 $line;
 }

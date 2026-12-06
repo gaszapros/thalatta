@@ -4,7 +4,6 @@
   z-index: 40;
   background: $white;
   border-bottom: 1px solid $line;
-  box-shadow: inset 0 3px 0 $blue;
 }
 
 .site-nav {
@@ -43,8 +42,9 @@
   padding: 0.45rem 0.6rem;
   color: $ink;
   text-decoration: none;
-  font-size: 0.9rem;
+  font-size: 0.84rem;
   font-weight: 400;
+  letter-spacing: 0.06em;
 }
 
 .site-menu a:hover {
