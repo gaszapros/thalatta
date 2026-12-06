@@ -268,9 +268,6 @@
       return;
     }
 
-    showStatus([
-      "This enquiry is complete, and it has not been sent.",
-      "Thalatta Marine S.A. has not published an email address, so this page cannot deliver the message. Nothing was stored. Your text is still in the form if you need to copy it."
-    ]);
+    showStatus(["This enquiry is complete, and it has not been sent."]);
   });
 })();
