@@ -1,0 +1,129 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: $white;
+  border-bottom: 1px solid $line;
+  box-shadow: inset 0 3px 0 $blue;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: $header;
+  width: min($max, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+.logo {
+  display: block;
+  line-height: 0;
+  flex: 0 0 auto;
+}
+
+.logo img {
+  height: 56px;
+  width: auto;
+}
+
+.site-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-menu a {
+  display: inline-block;
+  padding: 0.45rem 0.6rem;
+  color: $ink;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.site-menu a:hover {
+  color: $blue;
+}
+
+.site-menu a[aria-current="page"] {
+  color: $blue;
+  box-shadow: inset 0 -2px 0 $blue;
+}
+
+.nav-toggle {
+  display: none;
+  align-items: center;
+  gap: 0.55rem;
+  border: 1px solid $line;
+  background: $white;
+  color: $ink;
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.45rem 0.7rem;
+  cursor: pointer;
+}
+
+.nav-toggle-icon {
+  display: grid;
+  gap: 4px;
+  width: 18px;
+}
+
+.nav-toggle-icon span {
+  display: block;
+  height: 2px;
+  background: $ink;
+}
+
+.site-mobile-menu {
+  position: fixed;
+  inset: $header 0 0 0;
+  z-index: 50;
+  background: $white;
+  overflow: auto;
+  padding: 0.5rem 1.25rem 2rem;
+}
+
+.site-mobile-menu a {
+  display: block;
+  padding: 0.95rem 0;
+  border-bottom: 1px solid $line;
+  color: $ink;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.site-mobile-menu a[aria-current="page"] {
+  color: $blue;
+}
+
+body.nav-open {
+  overflow: hidden;
+}
+
+@media (max-width: $nav-break) {
+  .site-menu {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .logo img {
+    height: 48px;
+  }
+}
+
+@media (max-width: 700px) {
+  .site-nav {
+    width: min($max, calc(100% - 2rem));
+  }
+}

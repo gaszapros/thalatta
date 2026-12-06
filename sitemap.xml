@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- No public domain has been confirmed. Locations are the file names at the site root. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>index.html</loc></url>
+  <url><loc>about.html</loc></url>
+  <url><loc>technical.html</loc></url>
+  <url><loc>commercial.html</loc></url>
+  <url><loc>approach.html</loc></url>
+  <url><loc>contact.html</loc></url>
+  <url><loc>privacy.html</loc></url>
+  <url><loc>terms.html</loc></url>
+</urlset>

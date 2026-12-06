@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# Indexing stays off until publication is approved.
+# Page list: sitemap.xml

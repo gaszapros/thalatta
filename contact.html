@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Thalatta Marine S.A.</title>
+    <meta name="description" content="Send a ship management enquiry to Thalatta Marine S.A. Office email, telephone and address are not published yet." />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#075cb4" />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <noscript>
+      <style>
+        @media (max-width: 960px) {
+          .site-menu { display: flex; flex-direction: column; align-items: flex-end; }
+          .nav-toggle { display: none; }
+          .site-nav { align-items: flex-start; padding: 0.8rem 0; }
+        }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="logo" href="index.html">
+          <img src="images/logo.png" width="65" height="56" alt="Thalatta Marine S.A." />
+        </a>
+        <ul class="site-menu">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="technical.html">Technical</a></li>
+              <li><a href="commercial.html">Commercial</a></li>
+              <li><a href="approach.html">Approach</a></li>
+              <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="nav-toggle-label">Menu</span>
+        </button>
+      </nav>
+    </header>
+
+    <div id="mobile-menu" class="site-mobile-menu" hidden>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="technical.html">Technical</a>
+        <a href="commercial.html">Commercial</a>
+        <a href="approach.html">Approach</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+    </div>
+
+    <main id="content">
+
+      <header class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Contact</p>
+          <h1>Contact</h1>
+          <p class="lede">For ship management enquiries or potential business cooperation, please contact the company through the form on this page.</p>
+        </div>
+      </header>
+      <section class="section" id="enquiry">
+        <div class="container contact-layout">
+          <div>
+            <h2>Office details</h2>
+            <p>Email, telephone and office address have not been confirmed for publication, so they are not listed.</p>
+            <dl class="facts">
+              <div>
+                <dt>Email</dt>
+                <dd>Not published</dd>
+              </div>
+              <div>
+                <dt>Telephone</dt>
+                <dd>Not published</dd>
+              </div>
+              <div>
+                <dt>Office</dt>
+                <dd>Not published</dd>
+              </div>
+            </dl>
+          </div>
+          <div>
+            <h2>Enquiry form</h2>
+            <p>The form checks your enquiry in this browser. Thalatta Marine S.A. has not published an email address, so the form cannot deliver the message yet. It does not store what you type.</p>
+            <p>The <a href="privacy.html">Privacy page</a> describes that limit. Opening it will leave this page.</p>
+            <div id="form-errors" class="form-errors" role="alert" hidden></div>
+            <div id="form-status" class="form-status" tabindex="-1" role="status" hidden></div>
+            <form id="enquiry" action="contact.html#enquiry" method="post" novalidate data-recipient="">
+              <div class="hp" aria-hidden="true">
+                <label for="leave-blank">Leave this field blank</label>
+                <input id="leave-blank" name="leave-blank" type="text" tabindex="-1" autocomplete="off" />
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="full-name">Full name <span class="req" aria-hidden="true">*</span><span class="visually-hidden">required</span></label>
+                  <input id="full-name" name="full-name" type="text" autocomplete="name" maxlength="120" required />
+                  <p class="field-error" id="full-name-error" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="company-name">Company name <span class="req" aria-hidden="true">*</span><span class="visually-hidden">required</span></label>
+                  <input id="company-name" name="company-name" type="text" autocomplete="organization" maxlength="160" required />
+                  <p class="field-error" id="company-name-error" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="email">Email address <span class="req" aria-hidden="true">*</span><span class="visually-hidden">required</span></label>
+                  <input id="email" name="email" type="email" autocomplete="email" maxlength="160" required inputmode="email" />
+                  <p class="field-error" id="email-error" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="enquiry-type">Enquiry type <span class="req" aria-hidden="true">*</span><span class="visually-hidden">required</span></label>
+                  <select id="enquiry-type" name="enquiry-type" required>
+                    <option value="">Select an enquiry type</option>
+                    <option>Technical Management</option>
+                    <option>Commercial Management</option>
+                    <option>General Business Enquiry</option>
+                  </select>
+                  <p class="field-error" id="enquiry-type-error" hidden></p>
+                </div>
+                <div class="field full">
+                  <label for="vessel">Vessel name or IMO number <span class="visually-hidden">optional</span></label>
+                  <input id="vessel" name="vessel" type="text" maxlength="80" />
+                  <p class="field-error" id="vessel-error" hidden></p>
+                </div>
+                <div class="field full">
+                  <label for="message">Message <span class="req" aria-hidden="true">*</span><span class="visually-hidden">required</span></label>
+                  <textarea id="message" name="message" maxlength="4000" required></textarea>
+                  <p class="field-error" id="message-error" hidden></p>
+                </div>
+                <div class="full">
+                  <div class="check">
+                    <input id="privacy-ok" name="privacy" type="checkbox" value="yes" required />
+                    <label for="privacy-ok">I have read the <a href="privacy.html">Privacy page</a>. <span class="req" aria-hidden="true">*</span><span class="visually-hidden">required</span></label>
+                  </div>
+                  <p class="field-error" id="privacy-ok-error" hidden></p>
+                </div>
+                <div class="form-actions full">
+                  <button class="button" type="submit">Submit enquiry</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="footer-brand" href="index.html">
+            <img src="images/logo.png" width="68" height="58" alt="Thalatta Marine S.A." />
+          </a>
+          <p>Technical and commercial ship management.</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="technical.html">Technical</a></li>
+            <li><a href="commercial.html">Commercial</a></li>
+            <li><a href="approach.html">Approach</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms of use</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <p>Email, telephone and office address are not published yet.</p>
+          <p><a href="contact.html">Enquiry form</a></p>
+        </div>
+      </div>
+      <div class="container footer-base">
+        <p>© 2026 Thalatta Marine S.A. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/navbar.js"></script>
+    <script src="js/custom.js"></script>
+  </body>
+</html>

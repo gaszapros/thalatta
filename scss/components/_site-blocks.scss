@@ -1,0 +1,323 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+  min-height: calc(100vh - #{$header});
+  background: $white;
+}
+
+.hero-copy {
+  display: flex;
+  align-items: center;
+  padding: 4.5rem 3rem 4.5rem max(1.5rem, calc((100vw - #{$max}) / 2));
+}
+
+.hero-copy-inner {
+  max-width: 38rem;
+}
+
+.hero .lede {
+  color: $muted;
+  margin-bottom: 1.75rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hero-panel {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  min-height: 26rem;
+  padding: 2.5rem;
+  color: $white;
+  background:
+    radial-gradient(90% 70% at 100% 0%, rgba(7, 92, 180, 0.85), transparent 58%),
+    linear-gradient(165deg, #0a4d86 0%, $sea 68%);
+}
+
+.hero-mark {
+  position: absolute;
+  top: 16%;
+  left: 8%;
+  width: min(84%, 520px);
+  height: auto;
+  color: $white;
+}
+
+.hero-panel-caption {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  max-width: 14ch;
+  font-size: clamp(1.55rem, 2.4vw, 2.05rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+
+.intro-grid,
+.split,
+.service-grid,
+.pillar-grid,
+.contact-layout {
+  display: grid;
+  gap: 2rem 3rem;
+}
+
+.intro-grid {
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: start;
+}
+
+.service-grid {
+  grid-template-columns: 1.3fr 0.9fr;
+  align-items: stretch;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 2rem 1.75rem;
+  border: 1px solid $line;
+  background: $white;
+}
+
+.service-card p {
+  color: $muted;
+}
+
+.service-card ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: $ink;
+}
+
+.service-card li + li {
+  margin-top: 0.45rem;
+}
+
+.service-card .text-link {
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.service-card-primary {
+  background: $sea;
+  border-color: $sea;
+  color: $white;
+}
+
+.service-card-primary p,
+.service-card-primary .eyebrow {
+  color: #d5e4f2;
+}
+
+.service-card-primary ul {
+  color: $white;
+}
+
+.service-card-primary .text-link {
+  color: $white;
+}
+
+.pillar-grid,
+.principles,
+.cycle {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.pillar-grid {
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 2rem;
+}
+
+.pillar,
+.principle,
+.cycle li,
+.step-card {
+  margin: 0;
+}
+
+.pillar h3,
+.principle h3 {
+  color: $blue;
+}
+
+.band {
+  padding: 5.25rem 0;
+  scroll-margin-top: calc(#{$header} + 0.75rem);
+}
+
+.band-paper {
+  background: $paper;
+}
+
+.band-blue {
+  background: $blue;
+  color: $white;
+}
+
+.band-blue h2,
+.band-blue h3 {
+  color: $white;
+}
+
+.band-blue p,
+.band-blue .lede {
+  color: rgba($white, 0.9);
+}
+
+.band-blue a {
+  color: $white;
+  font-weight: 700;
+}
+
+.band-blue :focus-visible,
+.service-card-primary :focus-visible,
+.hero-panel :focus-visible,
+.site-footer :focus-visible {
+  outline-color: $white;
+}
+
+.principles {
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem 3rem;
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+}
+
+.steps,
+.cycle {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  counter-reset: step;
+}
+
+.steps li {
+  display: grid;
+  grid-template-columns: 4.25rem minmax(0, 1fr);
+  gap: 0.5rem 1rem;
+  padding: 1.35rem 0;
+  border-top: 1px solid $line;
+  counter-increment: step;
+}
+
+.steps li::before,
+.cycle li::before {
+  content: counter(step, decimal-leading-zero);
+  color: $blue;
+  font-weight: 700;
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.cycle {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.cycle li {
+  counter-increment: step;
+  padding-top: 0.25rem;
+}
+
+.cycle li::before {
+  display: block;
+  margin-bottom: 0.65rem;
+  font-size: 1.7rem;
+}
+
+.split {
+  grid-template-columns: 1fr 1fr;
+  margin-top: 1.5rem;
+}
+
+.split h3 {
+  color: $blue;
+}
+
+.report {
+  margin: 1.25rem 0 0;
+}
+
+.report div,
+.facts div {
+  display: grid;
+  grid-template-columns: minmax(11rem, 0.7fr) minmax(0, 1.3fr);
+  gap: 0.75rem 1.5rem;
+  padding: 1rem 0;
+  border-top: 1px solid $line;
+}
+
+.report dt,
+.facts dt {
+  font-weight: 700;
+  color: $blue;
+}
+
+.report dd,
+.facts dd {
+  margin: 0;
+}
+
+.stack-title {
+  margin-bottom: 0.35rem;
+}
+
+.section + .band,
+.band + .section {
+  border-top: 0;
+}
+
+@media (max-width: 900px) {
+  .hero,
+  .intro-grid,
+  .service-grid,
+  .split,
+  .contact-layout,
+  .cycle {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy {
+    padding: 3rem 1.25rem 2.25rem;
+  }
+
+  .hero {
+    min-height: 0;
+  }
+
+  .pillar-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .principles {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .band {
+    padding: 3.25rem 0;
+  }
+
+  .steps li,
+  .report div,
+  .facts div {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-panel {
+    min-height: 22rem;
+    padding: 2rem 1.25rem;
+  }
+}
