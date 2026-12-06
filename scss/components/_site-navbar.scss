@@ -44,7 +44,7 @@
   color: $ink;
   text-decoration: none;
   font-size: 0.9rem;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .site-menu a:hover {
@@ -64,7 +64,7 @@
   background: $white;
   color: $ink;
   font: inherit;
-  font-weight: 700;
+  font-weight: 500;
   font-size: 0.9rem;
   padding: 0.45rem 0.7rem;
   cursor: pointer;
@@ -97,7 +97,7 @@
   border-bottom: 1px solid $line;
   color: $ink;
   text-decoration: none;
-  font-weight: 700;
+  font-weight: 400;
 }
 
 .site-mobile-menu a[aria-current="page"] {

@@ -1,30 +1,16 @@
 @font-face {
-  font-family: "Montserrat";
+  font-family: "Instrument Sans";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("../fonts/montserrat/montserrat-400.woff2") format("woff2");
+  src: url("../fonts/instrument-sans/instrument-sans-400.woff2") format("woff2");
 }
 @font-face {
-  font-family: "Montserrat";
+  font-family: "Instrument Sans";
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("../fonts/montserrat/montserrat-500.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Montserrat";
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("../fonts/montserrat/montserrat-600.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Montserrat";
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("../fonts/montserrat/montserrat-700.woff2") format("woff2");
+  src: url("../fonts/instrument-sans/instrument-sans-500.woff2") format("woff2");
 }
 *,
 *::before,
@@ -38,7 +24,9 @@ html {
 
 body {
   margin: 0;
-  font-family: "Montserrat", "Segoe UI", sans-serif;
+  font-family: "Instrument Sans", "Segoe UI", sans-serif;
+  font-weight: 400;
+  font-synthesis: none;
   color: #1b2d42;
   background: #ffffff;
   font-size: 1.0625rem;
@@ -54,7 +42,7 @@ h1,
 h2,
 h3 {
   line-height: 1.18;
-  font-weight: 700;
+  font-weight: 500;
   letter-spacing: -0.025em;
   text-wrap: balance;
 }
@@ -62,6 +50,7 @@ h3 {
 h1 {
   margin: 0 0 1rem;
   font-size: clamp(2.15rem, 4.4vw, 3.45rem);
+  font-weight: 400;
 }
 
 h2 {
@@ -105,7 +94,7 @@ a:hover {
   color: #ffffff;
   padding: 0.6rem 1rem;
   text-decoration: none;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .skip-link:focus {
@@ -165,7 +154,7 @@ a:hover {
   margin: 0 0 0.75rem;
   color: #075cb4;
   font-size: 0.75rem;
-  font-weight: 700;
+  font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
@@ -179,7 +168,7 @@ a:hover {
   background: #075cb4;
   color: #ffffff;
   text-decoration: none;
-  font-weight: 700;
+  font-weight: 500;
   font-size: 0.95rem;
   font-family: inherit;
   border: 2px solid #075cb4;
@@ -217,7 +206,7 @@ a:hover {
 }
 
 .text-link {
-  font-weight: 700;
+  font-weight: 500;
   text-decoration: none;
 }
 
@@ -261,7 +250,7 @@ main > .page-hero:last-child {
 }
 
 .on-this-page a {
-  font-weight: 700;
+  font-weight: 500;
   font-size: 0.92rem;
   text-decoration: none;
 }
@@ -368,7 +357,7 @@ main > .page-hero:last-child {
   color: #1b2d42;
   text-decoration: none;
   font-size: 0.9rem;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .site-menu a:hover {
@@ -388,7 +377,7 @@ main > .page-hero:last-child {
   background: #ffffff;
   color: #1b2d42;
   font: inherit;
-  font-weight: 700;
+  font-weight: 500;
   font-size: 0.9rem;
   padding: 0.45rem 0.7rem;
   cursor: pointer;
@@ -421,7 +410,7 @@ main > .page-hero:last-child {
   border-bottom: 1px solid #d5dee6;
   color: #1b2d42;
   text-decoration: none;
-  font-weight: 700;
+  font-weight: 400;
 }
 
 .site-mobile-menu a[aria-current=page] {
@@ -515,7 +504,7 @@ body.nav-open {
   margin: 0;
   max-width: 14ch;
   font-size: clamp(1.55rem, 2.4vw, 2.05rem);
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.25;
   letter-spacing: -0.03em;
 }
@@ -637,7 +626,7 @@ body.nav-open {
 
 .band-navy a {
   color: #ffffff;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .band-navy :focus-visible,
@@ -676,7 +665,7 @@ body.nav-open {
 .cycle li::before {
   content: counter(step, decimal-leading-zero);
   color: #075cb4;
-  font-weight: 700;
+  font-weight: 500;
   font-size: 1.35rem;
   letter-spacing: -0.03em;
   line-height: 1.2;
@@ -722,7 +711,7 @@ body.nav-open {
 
 .report dt,
 .facts dt {
-  font-weight: 700;
+  font-weight: 500;
   color: #075cb4;
 }
 
@@ -820,14 +809,14 @@ body.nav-open {
 .field label,
 .check label {
   display: block;
-  font-weight: 700;
+  font-weight: 500;
   font-size: 0.95rem;
   margin-bottom: 0.4rem;
 }
 
 .req {
   color: #8f1d2c;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 input[type=text],
@@ -857,7 +846,7 @@ textarea {
 .field-error {
   color: #8f1d2c;
   font-size: 0.9rem;
-  font-weight: 600;
+  font-weight: 500;
   margin: 0.4rem 0 0;
 }
 

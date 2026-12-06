@@ -42,14 +42,14 @@
 .field label,
 .check label {
   display: block;
-  font-weight: 700;
+  font-weight: 500;
   font-size: 0.95rem;
   margin-bottom: 0.4rem;
 }
 
 .req {
   color: $danger;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 input[type="text"],
@@ -79,7 +79,7 @@ textarea {
 .field-error {
   color: $danger;
   font-size: 0.9rem;
-  font-weight: 600;
+  font-weight: 500;
   margin: 0.4rem 0 0;
 }
 
