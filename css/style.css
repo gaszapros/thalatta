@@ -344,6 +344,16 @@ text-align: center;}
 }
 
 
+#ourservices2 .row > [class*="col-"] + [class*="col-"] {
+    margin-top: 28px;
+}
+
+@media (min-width: 992px) {
+    #ourservices2 .row > [class*="col-"] + [class*="col-"] {
+        margin-top: 0;
+    }
+}
+
 .team-member .overlay {
     width: 100%;
     height: 100%;
@@ -354,39 +364,60 @@ text-align: center;}
     align-items: center;
     justify-content: center;
     box-sizing: border-box;
-    padding: 12px 14px;
-    background-color: rgba(35, 77, 169, 0.78);
+    padding: clamp(1.25rem, 6%, 2.5rem) clamp(1.5rem, 9%, 3rem);
+    background-color: rgba(12, 28, 64, 0.88);
     border-radius: 10px;
+    color: #fff;
+    text-align: center;
     opacity: 0;
-    overflow-x: hidden;
-    overflow-y: auto;
+    overflow: hidden;
     pointer-events: none;
     transition: opacity 0.4s ease;
 }
 
 .team-member .overlay h2 {
-    margin: 0 0 8px;
+    max-width: 18em;
+    margin: 0 0 0.75rem;
     padding: 0;
-    font-size: clamp(1.05rem, 2.4vw, 1.45rem);
-    line-height: 1.2;
-    color: rgba(255, 255, 255, 0.95);
+    font-size: clamp(1.05rem, 2vw, 1.5rem);
+    line-height: 1.25;
+    color: #fff !important;
 }
 
 .team-member .overlay p {
-    margin: 0 0 10px;
+    max-width: 34em;
+    margin: 0 0 1rem;
     padding: 0;
-    font-size: clamp(0.9rem, 1.7vw, 1.05rem);
-    line-height: 1.35;
-    color: #fff;
+    font-size: clamp(0.95rem, 1.3vw, 1.05rem);
+    line-height: 1.5;
+    color: #fff !important;
 }
 
 .team-member .overlay .btn {
     flex: 0 0 auto;
     margin: 0;
-    padding: 6px 16px;
-    font-size: 0.8rem;
+    padding: 8px 22px;
+    font-size: 0.85rem;
     line-height: 1.2;
+    color: #fff;
     white-space: normal;
+}
+
+@media (max-width: 767.98px) {
+    #ourservices2 .team-member .overlay {
+        padding: 16px 22px;
+    }
+
+    #ourservices2 .team-member .overlay h2 {
+        font-size: 1rem;
+        margin-bottom: 0.45rem;
+    }
+
+    #ourservices2 .team-member .overlay p {
+        font-size: 0.84rem;
+        line-height: 1.35;
+        margin-bottom: 0.6rem;
+    }
 }
 
 .team-member h5 {
