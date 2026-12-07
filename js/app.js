@@ -16,7 +16,7 @@ $(document).ready(function () {
                 nav: false,
             },
             768: {
-                nav: false,
+                nav: true,
             }
         }
     })
