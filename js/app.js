@@ -51,4 +51,21 @@ $(document).ready(function () {
         autoplay: true,
         autoplayTimeout: 4000,
     })
+
+    function fineHover() {
+        return window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    }
+
+    $(".team-member").on("click", function (event) {
+        if (fineHover()) {
+            return;
+        }
+        if ($(event.target).closest("a, button").length) {
+            return;
+        }
+        var card = $(this);
+        var open = card.hasClass("is-open");
+        $(".team-member.is-open").not(card).removeClass("is-open").attr("aria-expanded", "false");
+        card.toggleClass("is-open", !open).attr("aria-expanded", open ? "false" : "true");
+    });
 });

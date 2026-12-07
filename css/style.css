@@ -330,34 +330,63 @@ text-align: center;}
 
 .team-member {
     text-align: center;
-    display: inline-block;
-    overflow: hidden; /* Скрываем всё за контуром */
-
+    display: block;
+    width: 100%;
+    overflow: hidden;
+    cursor: pointer;
 }
 
 .team-member .image{
     position: relative;
     z-index: 2;
     overflow: hidden;
-    transition: 1s; /* Время эффекта */
     display: block;
 }
 
-
-.team-member:hover .image{
-    transform: scale(0.95); /* Увеличиваем масштаб */
-}
 
 .team-member .overlay {
     width: 100%;
     height: 100%;
     position: absolute;
-    left: 0;
-    top: -10%;
-    background-color: rgba(35, 77, 169, 0.55);
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    background-color: rgba(35, 77, 169, 0.78);
     border-radius: 10px;
     opacity: 0;
-    transition: all 0.6s ease;
+    overflow-x: hidden;
+    overflow-y: auto;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+.team-member .overlay h2 {
+    margin: 0 0 8px;
+    padding: 0;
+    font-size: clamp(1.05rem, 2.4vw, 1.45rem);
+    line-height: 1.2;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.team-member .overlay p {
+    margin: 0 0 10px;
+    padding: 0;
+    font-size: clamp(0.9rem, 1.7vw, 1.05rem);
+    line-height: 1.35;
+    color: #fff;
+}
+
+.team-member .overlay .btn {
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 6px 16px;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    white-space: normal;
 }
 
 .team-member h5 {
@@ -385,9 +414,11 @@ text-align: center;}
     opacity: 1;
 }
 
-.team-member:hover .overlay {
-    top: 0%;
+.team-member:hover .overlay,
+.team-member:focus-within .overlay,
+.team-member.is-open .overlay {
     opacity: 1;
+    pointer-events: auto;
 }
 
 #reviews {
